@@ -2,7 +2,7 @@
 title: "Profile"
 description: "地図とUNIXとブレイクコアが好きなソフトウェアエンジニア。"
 order: 0
-updated: "2026-08-04"
+updated: "2026-12-31"
 ---
 
 ## Taro Matsuzawa aka. btm (smellman)
@@ -70,6 +70,7 @@ updated: "2026-08-04"
 
 #### 雑誌
 
+- Interface
 - Software Design
 - C Magazine
 
