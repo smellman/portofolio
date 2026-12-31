@@ -1,6 +1,8 @@
-# Cloudflare Pages 用の設定。
-# ダッシュボードの Git 連携でビルドさせる場合はこのファイルは必須ではないが、
-# `npx wrangler pages deploy` でローカル/CI から直接デプロイする場合に使う。
+# Cloudflare Workers (Static Assets) 用の設定。
+# `pnpm build` で dist/ を生成し、`pnpm run deploy` (wrangler deploy) でデプロイする。
 name = "portofolio"
 compatibility_date = "2026-08-04"
-pages_build_output_dir = "dist"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"

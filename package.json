@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
@@ -22,7 +23,8 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "daisyui": "^5.8.3",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@12.31.0"
 }
